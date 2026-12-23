@@ -1,8 +1,9 @@
 class Msentinel < Formula
-  desc "Command line tool for MediaSentinel: check Plex libraries for missing episodes"
+  desc "Command-line tool for MediaSentinel: check Plex libraries for missing episodes"
   homepage "https://github.com/justplainapps/homebrew-msentinel-tap"
-  version "0.1.0"
   license "MIT"
+
+  depends_on macos: :tahoe
 
   on_macos do
     on_arm do
@@ -10,8 +11,6 @@ class Msentinel < Formula
       sha256 "957c97b55966727ae9e728129140391fc29fc606238ebccc6957ca23f4e18cea"
     end
   end
-
-  depends_on macos: :tahoe
 
   def install
     bin.install "msentinel"
