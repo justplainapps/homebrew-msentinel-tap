@@ -111,6 +111,14 @@ This shows where the key comes from (masked) and asks TMDb whether it works.
 
 Output can be written as JSON for scripts (`--format json`).
 
+## Attribution
+
+<img src="tmdb-logo.svg" alt="TMDB logo" width="120">
+
+This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+`msentinel version` shows the same notice.
+
 ## Privacy
 
 - msentinel talks to your Plex servers, plex.tv and TMDb. It sends nothing to the author.
@@ -119,7 +127,7 @@ Output can be written as JSON for scripts (`--format json`).
 ## Notes
 
 - The binary is signed with a Developer ID certificate and notarized by Apple.
-- This project is not affiliated with or endorsed by Plex, Inc. or TMDb. This product uses the TMDb API but is not endorsed or certified by TMDb.
+- This project is not affiliated with or endorsed by Plex, Inc. or TMDB.
 
 ## License
 
